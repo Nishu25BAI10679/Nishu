@@ -6,7 +6,7 @@
 - **College/University:** VIT BHOPAL UNIVERSITY
 
 ## 🌱 What I Hope to Learn
-I hope to learn and improve my skills in [your interest, e.g., programming, data science, web development] and become confident in building real-world projects.
+I hope to learn and improve my skills in programming, data science, web development and become confident in building real-world projects.
 
 ## 🚀 Goals
 - Improve coding skills
